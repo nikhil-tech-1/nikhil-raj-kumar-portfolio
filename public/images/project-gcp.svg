@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070914"/>
+      <stop offset="100%" stop-color="#130E29"/>
+    </linearGradient>
+    <linearGradient id="cl3" x1="200" y1="100" x2="600" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5865FF"/>
+      <stop offset="50%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg3)"/>
+  <path d="M280 280H525C562 280 590 252 590 216C590 183 566 156 534 152C520 112 482 86 438 86C384 86 340 124 333 176C300 180 274 208 274 242C274 264 277 280 280 280Z" fill="#0F152B" stroke="url(#cl3)" stroke-width="3"/>
+  <rect x="210" y="315" width="110" height="64" rx="12" fill="#121830" stroke="#5865FF" stroke-opacity="0.7" stroke-width="2"/>
+  <rect x="345" y="315" width="110" height="64" rx="12" fill="#121830" stroke="#00E5FF" stroke-opacity="0.7" stroke-width="2"/>
+  <rect x="480" y="315" width="110" height="64" rx="12" fill="#121830" stroke="#A855F7" stroke-opacity="0.7" stroke-width="2"/>
+  <path d="M265 315V280M400 315V280M535 315V280" stroke="url(#cl3)" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="400" cy="190" r="32" stroke="#00E5FF" stroke-width="2" stroke-opacity="0.8"/>
+  <circle cx="400" cy="190" r="12" fill="#5865FF"/>
+  <rect x="234" y="340" width="62" height="10" rx="5" fill="#5865FF" opacity="0.8"/>
+  <rect x="369" y="340" width="62" height="10" rx="5" fill="#00E5FF" opacity="0.8"/>
+  <rect x="504" y="340" width="62" height="10" rx="5" fill="#A855F7" opacity="0.8"/>
+</svg>
+

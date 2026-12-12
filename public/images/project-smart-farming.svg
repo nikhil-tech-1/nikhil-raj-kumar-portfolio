@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071118"/>
+      <stop offset="100%" stop-color="#0E1528"/>
+    </linearGradient>
+    <linearGradient id="cy2" x1="160" y1="80" x2="640" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#5865FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <circle cx="400" cy="225" r="160" stroke="#00E5FF" stroke-opacity="0.2" stroke-width="2"/>
+  <circle cx="400" cy="225" r="108" stroke="#5865FF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M400 117V65M400 385V333M292 225H230M570 225H508" stroke="url(#cy2)" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="330" y="160" width="140" height="130" rx="26" fill="#0D192B" stroke="url(#cy2)" stroke-width="2.5"/>
+  <path d="M400 255C400 255 368 232 368 205C368 189 382 180 400 180C418 180 432 189 432 205C432 232 400 255 400 255Z" fill="#00E5FF" fill-opacity="0.22" stroke="#00E5FF" stroke-width="2.5"/>
+  <path d="M400 182V254M400 212L420 198M400 226L382 212" stroke="#00E5FF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="200" cy="140" r="34" fill="#0F172A" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="600" cy="140" r="34" fill="#0F172A" stroke="#5865FF" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="200" cy="310" r="34" fill="#0F172A" stroke="#A855F7" stroke-opacity="0.6" stroke-width="2"/>
+  <circle cx="600" cy="310" r="34" fill="#0F172A" stroke="#00E5FF" stroke-opacity="0.6" stroke-width="2"/>
+  <path d="M230 156L330 202M570 156L470 202M230 294L330 248M570 294L470 248" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="5 5"/>
+</svg>
+
